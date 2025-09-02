@@ -1,0 +1,24 @@
+{
+  "name": "eshopweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mantamey/eshopweb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mantamey/eshopweb/issues"
+  },
+  "homepage": "https://github.com/mantamey/eshopweb#readme",
+
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
